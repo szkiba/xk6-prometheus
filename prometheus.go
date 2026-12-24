@@ -13,7 +13,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/sirupsen/logrus"
 	"github.com/szkiba/xk6-prometheus/internal"
-	"go.k6.io/k6/output"
+	"go.k6.io/k6/v2/output"
 )
 
 const defaultPort = 5656

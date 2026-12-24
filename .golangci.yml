@@ -40,7 +40,7 @@ linters:
             - github.com/gorilla/schema
             - github.com/prometheus/client_golang
             - github.com/sirupsen/logrus
-            - go.k6.io/k6
+            - go.k6.io/k6/v2
             - github.com/szkiba/xk6-prometheus
 issues:
   max-issues-per-linter: 0
