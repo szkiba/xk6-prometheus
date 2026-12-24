@@ -39,9 +39,9 @@ You can build the k6 binary on various platforms, each with its requirements. Th
 
 #### Prerequisites
 
-- **Go** - Latest version (matching [k6](https://github.com/grafana/k6#build-from-source) and [xk6](https://github.com/grafana/xk6#requirements) requirements)
+- **Go** - 1.26 or later (matching [k6](https://github.com/grafana/k6#build-from-source) and [xk6](https://github.com/grafana/xk6#requirements) requirements)
 - **Git** - For cloning the repository
-- **xk6** - Extension builder for k6
+- **xk6** - Extension builder for k6 (v1.5.3 or later for k6 v2)
 
 #### Install Latest Release
 
